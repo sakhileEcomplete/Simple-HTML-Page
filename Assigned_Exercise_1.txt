@@ -1,0 +1,25 @@
+
+
+Create GitHub repository ("Simple HTML Page")
+
+Create local project folder
+
+Clone repository
+
+Create branches (main, staging, dev)
+
+Switch to dev branch
+
+Create feature branch (feature-my-first-page)
+
+Build HTML/CSS/JS page
+
+Commit changes
+
+Push to GitHub
+
+Create PR to dev branch
+
+Request review
+
+Team assessment
