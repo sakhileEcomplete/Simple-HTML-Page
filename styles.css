@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #cccccc4f, #050606);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Container */
+.container {
+  background: rgb(240, 240, 240);
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 4px 10px rgba(251, 251, 251, 0.2);
+}
+
+/* Buttons */
+button {
+  margin: 10px;
+  padding: 10px 15px;
+  border: none;
+  background: #000000;
+  color: rgb(255, 255, 255);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #000000;
+}
+
+/* Input */
+input {
+  padding: 10px;
+  margin-top: 10px;
+  width: 80%;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .container {
+    width: 95%;
+  }
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.container {
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Button click animation */
+button:active {
+  transform: scale(0.95);
+}
+
+/* Smooth hover */
+button {
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+/*Message animation */
+#message {
+  transition: all 0.3s ease;
+}
+
+/*Input focus effect */
+input:focus {
+  outline: none;
+  border: 2px solid #007bff;
+  transform: scale(1.03);
+  transition: 0.2s;
+}
